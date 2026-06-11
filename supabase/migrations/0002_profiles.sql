@@ -10,7 +10,7 @@ create table public.profiles (
   display_name    text,
   instagram_handle text,
   birthday        date,
-  referral_code   text unique not null default encode(gen_random_bytes(6), 'hex'),
+  referral_code   text unique not null default encode(extensions.gen_random_bytes(6), 'hex'),
   referred_by     uuid references public.profiles(id),
   is_admin        boolean not null default false,
   is_blocked      boolean not null default false,

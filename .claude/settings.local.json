@@ -17,7 +17,8 @@
       "Bash(echo.)",
       "Bash(npm run *)",
       "Bash(node -e ' *)",
-      "Bash(node --input-type=module -e ' *)"
+      "Bash(node --input-type=module -e ' *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp"
     ]
   }
 }

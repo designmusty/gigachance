@@ -37,7 +37,7 @@ create trigger trg_draws_updated_at
 
 create table public.coupons (
   id         uuid primary key default gen_random_uuid(),
-  code       text unique not null default upper(encode(gen_random_bytes(5), 'hex')),
+  code       text unique not null default upper(encode(extensions.gen_random_bytes(5), 'hex')),
   user_id    uuid not null references public.profiles(id) on delete cascade,
   draw_id    uuid references public.draws(id) on delete set null,
   reward_fr  text not null,
